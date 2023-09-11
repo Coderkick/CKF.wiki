@@ -1,4 +1,4 @@
-### Welcome to the **CKF Docs**!
+**Welcome to the CKF Docs!**
 
 Follow the menu at the right of your screen to navigate the documentation, that should cover everything you might be interested in, from **tutorials** to **internal documentation**.
 
